@@ -1,0 +1,21 @@
+{
+  "basepath": "",
+  "images": [
+    {
+      "frame": 0,
+      "file": "IOK6432_normal.png"
+    },
+    {
+      "frame": 1,
+      "file": "IOK6432_pressed.png"
+    },
+    {
+      "frame": 2,
+      "file": "IOK6432_blocked.png"
+    },
+    {
+      "frame": 3,
+      "file": "IOK6432_hover.png"
+    }
+  ]
+}

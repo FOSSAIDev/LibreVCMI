@@ -1,0 +1,21 @@
+{
+  "basepath": "",
+  "images": [
+    {
+      "frame": 0,
+      "file": "IOKAY32_normal.png"
+    },
+    {
+      "frame": 1,
+      "file": "IOKAY32_pressed.png"
+    },
+    {
+      "frame": 2,
+      "file": "IOKAY32_blocked.png"
+    },
+    {
+      "frame": 3,
+      "file": "IOKAY32_hover.png"
+    }
+  ]
+}

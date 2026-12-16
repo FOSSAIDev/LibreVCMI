@@ -1,0 +1,21 @@
+{
+  "basepath": "",
+  "images": [
+    {
+      "frame": 0,
+      "file": "IAM009_normal.png"
+    },
+    {
+      "frame": 1,
+      "file": "IAM009_pressed.png"
+    },
+    {
+      "frame": 2,
+      "file": "IAM009_blocked.png"
+    },
+    {
+      "frame": 3,
+      "file": "IAM009_hover.png"
+    }
+  ]
+}
