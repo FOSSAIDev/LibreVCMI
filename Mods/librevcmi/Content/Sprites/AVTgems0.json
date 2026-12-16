@@ -1,0 +1,12 @@
+{
+  "basepath": "",
+  "sequences": [
+    {
+      "group": 0,
+      "frames": [
+        "AVTgems0.png"
+      ],
+      "generateShadow": 2
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "basepath": "",
+  "images": [
+    {
+      "frame": 0,
+      "file": "SMALRES_wood.png"
+    },
+    {
+      "frame": 1,
+      "file": "SMALRES_mercury.png"
+    },
+    {
+      "frame": 5,
+      "file": "SMALRES_gems.png"
+    }
+  ]
+}

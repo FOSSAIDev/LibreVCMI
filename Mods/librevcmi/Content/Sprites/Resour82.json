@@ -1,0 +1,17 @@
+{
+  "basepath": "",
+  "images": [
+    {
+      "frame": 0,
+      "file": "RESOUR82_wood.png"
+    },
+    {
+      "frame": 1,
+      "file": "RESOUR82_mercury.png"
+    },
+    {
+      "frame": 5,
+      "file": "RESOUR82_gems.png"
+    }
+  ]
+}
