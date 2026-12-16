@@ -1,0 +1,21 @@
+{
+  "basepath": "",
+  "images": [
+    {
+      "frame": 0,
+      "file": "MMENUQT_normal.png"
+    },
+    {
+      "frame": 1,
+      "file": "MMENUQT_pressed.png"
+    },
+    {
+      "frame": 2,
+      "file": "MMENUQT_blocked.png"
+    },
+    {
+      "frame": 3,
+      "file": "MMENUQT_hover.png"
+    }
+  ]
+}

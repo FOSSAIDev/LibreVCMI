@@ -1,0 +1,21 @@
+{
+  "basepath": "",
+  "images": [
+    {
+      "frame": 0,
+      "file": "MMENULG_normal.png"
+    },
+    {
+      "frame": 1,
+      "file": "MMENULG_pressed.png"
+    },
+    {
+      "frame": 2,
+      "file": "MMENULG_blocked.png"
+    },
+    {
+      "frame": 3,
+      "file": "MMENULG_hover.png"
+    }
+  ]
+}
