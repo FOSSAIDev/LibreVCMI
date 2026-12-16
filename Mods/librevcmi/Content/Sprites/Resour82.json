@@ -10,6 +10,10 @@
       "file": "RESOUR82_mercury.png"
     },
     {
+      "frame": 2,
+      "file": "RESOUR82_ore.png"
+    },
+    {
       "frame": 3,
       "file": "RESOUR82_sulfur.png"
     },
@@ -20,6 +24,10 @@
     {
       "frame": 5,
       "file": "RESOUR82_gems.png"
+    },
+    {
+      "frame": 6,
+      "file": "RESOUR82_gold.png"
     }
   ]
 }

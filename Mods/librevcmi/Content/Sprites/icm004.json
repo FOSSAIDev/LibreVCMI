@@ -1,0 +1,21 @@
+{
+  "basepath": "",
+  "images": [
+    {
+      "frame": 0,
+      "file": "icm004_0.png"
+    },
+    {
+      "frame": 1,
+      "file": "icm004_1.png"
+    },
+    {
+      "frame": 2,
+      "file": "icm004_2.png"
+    },
+    {
+      "frame": 3,
+      "file": "icm004_3.png"
+    }
+  ]
+}
