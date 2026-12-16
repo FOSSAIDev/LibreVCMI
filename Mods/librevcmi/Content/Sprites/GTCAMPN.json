@@ -1,0 +1,21 @@
+{
+  "basepath": "",
+  "images": [
+    {
+      "frame": 0,
+      "file": "GTCAMPN_normal.png"
+    },
+    {
+      "frame": 1,
+      "file": "GTCAMPN_pressed.png"
+    },
+    {
+      "frame": 2,
+      "file": "GTCAMPN_blocked.png"
+    },
+    {
+      "frame": 3,
+      "file": "GTCAMPN_hover.png"
+    }
+  ]
+}

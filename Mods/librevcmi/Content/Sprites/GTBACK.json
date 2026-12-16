@@ -1,0 +1,21 @@
+{
+  "basepath": "",
+  "images": [
+    {
+      "frame": 0,
+      "file": "GTBACK_normal.png"
+    },
+    {
+      "frame": 1,
+      "file": "GTBACK_pressed.png"
+    },
+    {
+      "frame": 2,
+      "file": "GTBACK_blocked.png"
+    },
+    {
+      "frame": 3,
+      "file": "GTBACK_hover.png"
+    }
+  ]
+}

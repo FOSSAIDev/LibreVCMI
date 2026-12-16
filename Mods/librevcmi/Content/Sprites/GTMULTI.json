@@ -1,0 +1,21 @@
+{
+  "basepath": "",
+  "images": [
+    {
+      "frame": 0,
+      "file": "GTMULTI_normal.png"
+    },
+    {
+      "frame": 1,
+      "file": "GTMULTI_pressed.png"
+    },
+    {
+      "frame": 2,
+      "file": "GTMULTI_blocked.png"
+    },
+    {
+      "frame": 3,
+      "file": "GTMULTI_hover.png"
+    }
+  ]
+}
