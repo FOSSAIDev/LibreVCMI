@@ -1,0 +1,29 @@
+{
+  "basepath": "",
+  "images": [
+    {
+      "frame": 0,
+      "file": "PSKIL42_0.png"
+    },
+    {
+      "frame": 1,
+      "file": "PSKIL42_1.png"
+    },
+    {
+      "frame": 2,
+      "file": "PSKIL42_2.png"
+    },
+    {
+      "frame": 3,
+      "file": "PSKIL42_3.png"
+    },
+    {
+      "frame": 4,
+      "file": "PSKIL42_4.png"
+    },
+    {
+      "frame": 5,
+      "file": "PSKIL42_5.png"
+    }
+  ]
+}

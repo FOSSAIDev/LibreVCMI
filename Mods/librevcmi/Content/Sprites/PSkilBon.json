@@ -1,0 +1,21 @@
+{
+  "basepath": "",
+  "images": [
+    {
+      "frame": 0,
+      "file": "PSkilBon_0.png"
+    },
+    {
+      "frame": 1,
+      "file": "PSkilBon_1.png"
+    },
+    {
+      "frame": 2,
+      "file": "PSkilBon_2.png"
+    },
+    {
+      "frame": 3,
+      "file": "PSkilBon_3.png"
+    }
+  ]
+}

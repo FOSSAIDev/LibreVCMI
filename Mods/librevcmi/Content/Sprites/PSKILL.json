@@ -1,0 +1,29 @@
+{
+  "basepath": "",
+  "images": [
+    {
+      "frame": 0,
+      "file": "PSKILL_0.png"
+    },
+    {
+      "frame": 1,
+      "file": "PSKILL_1.png"
+    },
+    {
+      "frame": 2,
+      "file": "PSKILL_2.png"
+    },
+    {
+      "frame": 3,
+      "file": "PSKILL_3.png"
+    },
+    {
+      "frame": 4,
+      "file": "PSKILL_4.png"
+    },
+    {
+      "frame": 5,
+      "file": "PSKILL_5.png"
+    }
+  ]
+}

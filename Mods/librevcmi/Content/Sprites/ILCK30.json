@@ -1,0 +1,33 @@
+{
+  "basepath": "",
+  "images": [
+    {
+      "frame": 0,
+      "file": "ILCK30_0.png"
+    },
+    {
+      "frame": 1,
+      "file": "ILCK30_1.png"
+    },
+    {
+      "frame": 2,
+      "file": "ILCK30_2.png"
+    },
+    {
+      "frame": 3,
+      "file": "ILCK30_3.png"
+    },
+    {
+      "frame": 4,
+      "file": "ILCK30_4.png"
+    },
+    {
+      "frame": 5,
+      "file": "ILCK30_5.png"
+    },
+    {
+      "frame": 6,
+      "file": "ILCK30_6.png"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "basepath": "",
+  "images": [
+    {
+      "frame": 0,
+      "file": "Crspell_00.png"
+    },
+    {
+      "frame": 1,
+      "file": "Crspell_01.png"
+    },
+    {
+      "frame": 2,
+      "file": "Crspell_02.png"
+    },
+    {
+      "frame": 3,
+      "file": "Crspell_03.png"
+    },
+    {
+      "frame": 4,
+      "file": "Crspell_04.png"
+    },
+    {
+      "frame": 5,
+      "file": "Crspell_05.png"
+    },
+    {
+      "frame": 6,
+      "file": "Crspell_06.png"
+    },
+    {
+      "frame": 7,
+      "file": "Crspell_07.png"
+    },
+    {
+      "frame": 8,
+      "file": "Crspell_08.png"
+    },
+    {
+      "frame": 9,
+      "file": "Crspell_09.png"
+    },
+    {
+      "frame": 10,
+      "file": "Crspell_10.png"
+    },
+    {
+      "frame": 11,
+      "file": "Crspell_11.png"
+    },
+    {
+      "frame": 12,
+      "file": "Crspell_12.png"
+    },
+    {
+      "frame": 13,
+      "file": "Crspell_13.png"
+    },
+    {
+      "frame": 14,
+      "file": "Crspell_14.png"
+    },
+    {
+      "frame": 15,
+      "file": "Crspell_15.png"
+    },
+    {
+      "frame": 16,
+      "file": "Crspell_16.png"
+    },
+    {
+      "frame": 17,
+      "file": "Crspell_17.png"
+    },
+    {
+      "frame": 18,
+      "file": "Crspell_18.png"
+    },
+    {
+      "frame": 19,
+      "file": "Crspell_19.png"
+    }
+  ]
+}
