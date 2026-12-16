@@ -10,6 +10,14 @@
       "file": "RESOURCE_mercury.png"
     },
     {
+      "frame": 3,
+      "file": "RESOURCE_sulfur.png"
+    },
+    {
+      "frame": 4,
+      "file": "RESOURCE_crystal.png"
+    },
+    {
       "frame": 5,
       "file": "RESOURCE_gems.png"
     }

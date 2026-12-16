@@ -10,6 +10,14 @@
       "file": "SMALRES_mercury.png"
     },
     {
+      "frame": 3,
+      "file": "SMALRES_sulfur.png"
+    },
+    {
+      "frame": 4,
+      "file": "SMALRES_crystal.png"
+    },
+    {
       "frame": 5,
       "file": "SMALRES_gems.png"
     }
