@@ -1,0 +1,21 @@
+{
+  "basepath": "",
+  "images": [
+    {
+      "frame": 0,
+      "file": "Schools_0.png"
+    },
+    {
+      "frame": 1,
+      "file": "Schools_1.png"
+    },
+    {
+      "frame": 2,
+      "file": "Schools_2.png"
+    },
+    {
+      "frame": 3,
+      "file": "Schools_3.png"
+    }
+  ]
+}
