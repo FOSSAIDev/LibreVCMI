@@ -1,0 +1,21 @@
+{
+  "basepath": "",
+  "images": [
+    {
+      "frame": 0,
+      "file": "hsbtns4_0.png"
+    },
+    {
+      "frame": 1,
+      "file": "hsbtns4_1.png"
+    },
+    {
+      "frame": 2,
+      "file": "hsbtns4_2.png"
+    },
+    {
+      "frame": 3,
+      "file": "hsbtns4_3.png"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "basepath": "",
+  "images": [
+    {
+      "frame": 0,
+      "file": "SYSOPCHK_0.png"
+    },
+    {
+      "frame": 1,
+      "file": "SYSOPCHK_1.png"
+    }
+  ]
+}

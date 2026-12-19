@@ -1,0 +1,109 @@
+{
+  "basepath": "",
+  "images": [
+    {
+      "frame": 0,
+      "file": "imana_0.png"
+    },
+    {
+      "frame": 1,
+      "file": "imana_1.png"
+    },
+    {
+      "frame": 2,
+      "file": "imana_2.png"
+    },
+    {
+      "frame": 3,
+      "file": "imana_3.png"
+    },
+    {
+      "frame": 4,
+      "file": "imana_4.png"
+    },
+    {
+      "frame": 5,
+      "file": "imana_5.png"
+    },
+    {
+      "frame": 6,
+      "file": "imana_6.png"
+    },
+    {
+      "frame": 7,
+      "file": "imana_7.png"
+    },
+    {
+      "frame": 8,
+      "file": "imana_8.png"
+    },
+    {
+      "frame": 9,
+      "file": "imana_9.png"
+    },
+    {
+      "frame": 10,
+      "file": "imana_10.png"
+    },
+    {
+      "frame": 11,
+      "file": "imana_11.png"
+    },
+    {
+      "frame": 12,
+      "file": "imana_12.png"
+    },
+    {
+      "frame": 13,
+      "file": "imana_13.png"
+    },
+    {
+      "frame": 14,
+      "file": "imana_14.png"
+    },
+    {
+      "frame": 15,
+      "file": "imana_15.png"
+    },
+    {
+      "frame": 16,
+      "file": "imana_16.png"
+    },
+    {
+      "frame": 17,
+      "file": "imana_17.png"
+    },
+    {
+      "frame": 18,
+      "file": "imana_18.png"
+    },
+    {
+      "frame": 19,
+      "file": "imana_19.png"
+    },
+    {
+      "frame": 20,
+      "file": "imana_20.png"
+    },
+    {
+      "frame": 21,
+      "file": "imana_21.png"
+    },
+    {
+      "frame": 22,
+      "file": "imana_22.png"
+    },
+    {
+      "frame": 23,
+      "file": "imana_23.png"
+    },
+    {
+      "frame": 24,
+      "file": "imana_24.png"
+    },
+    {
+      "frame": 25,
+      "file": "imana_25.png"
+    }
+  ]
+}
