@@ -1,0 +1,73 @@
+{
+  "basepath": "",
+  "images": [
+    {
+      "frame": 0,
+      "file": "cobbrd_00.png"
+    },
+    {
+      "frame": 1,
+      "file": "cobbrd_01.png"
+    },
+    {
+      "frame": 2,
+      "file": "cobbrd_02.png"
+    },
+    {
+      "frame": 3,
+      "file": "cobbrd_03.png"
+    },
+    {
+      "frame": 4,
+      "file": "cobbrd_04.png"
+    },
+    {
+      "frame": 5,
+      "file": "cobbrd_05.png"
+    },
+    {
+      "frame": 6,
+      "file": "cobbrd_06.png"
+    },
+    {
+      "frame": 7,
+      "file": "cobbrd_07.png"
+    },
+    {
+      "frame": 8,
+      "file": "cobbrd_08.png"
+    },
+    {
+      "frame": 9,
+      "file": "cobbrd_09.png"
+    },
+    {
+      "frame": 10,
+      "file": "cobbrd_10.png"
+    },
+    {
+      "frame": 11,
+      "file": "cobbrd_11.png"
+    },
+    {
+      "frame": 12,
+      "file": "cobbrd_12.png"
+    },
+    {
+      "frame": 13,
+      "file": "cobbrd_13.png"
+    },
+    {
+      "frame": 14,
+      "file": "cobbrd_14.png"
+    },
+    {
+      "frame": 15,
+      "file": "cobbrd_15.png"
+    },
+    {
+      "frame": 16,
+      "file": "cobbrd_16.png"
+    }
+  ]
+}

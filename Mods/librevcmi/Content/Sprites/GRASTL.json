@@ -1,0 +1,321 @@
+{
+  "basepath": "",
+  "images": [
+    {
+      "frame": 0,
+      "file": "GRASTL_00.png"
+    },
+    {
+      "frame": 1,
+      "file": "GRASTL_01.png"
+    },
+    {
+      "frame": 2,
+      "file": "GRASTL_02.png"
+    },
+    {
+      "frame": 3,
+      "file": "GRASTL_03.png"
+    },
+    {
+      "frame": 4,
+      "file": "GRASTL_04.png"
+    },
+    {
+      "frame": 5,
+      "file": "GRASTL_05.png"
+    },
+    {
+      "frame": 6,
+      "file": "GRASTL_06.png"
+    },
+    {
+      "frame": 7,
+      "file": "GRASTL_07.png"
+    },
+    {
+      "frame": 8,
+      "file": "GRASTL_08.png"
+    },
+    {
+      "frame": 9,
+      "file": "GRASTL_09.png"
+    },
+    {
+      "frame": 10,
+      "file": "GRASTL_10.png"
+    },
+    {
+      "frame": 11,
+      "file": "GRASTL_11.png"
+    },
+    {
+      "frame": 12,
+      "file": "GRASTL_12.png"
+    },
+    {
+      "frame": 13,
+      "file": "GRASTL_13.png"
+    },
+    {
+      "frame": 14,
+      "file": "GRASTL_14.png"
+    },
+    {
+      "frame": 15,
+      "file": "GRASTL_15.png"
+    },
+    {
+      "frame": 16,
+      "file": "GRASTL_16.png"
+    },
+    {
+      "frame": 17,
+      "file": "GRASTL_17.png"
+    },
+    {
+      "frame": 18,
+      "file": "GRASTL_18.png"
+    },
+    {
+      "frame": 19,
+      "file": "GRASTL_19.png"
+    },
+    {
+      "frame": 20,
+      "file": "GRASTL_20.png"
+    },
+    {
+      "frame": 21,
+      "file": "GRASTL_21.png"
+    },
+    {
+      "frame": 22,
+      "file": "GRASTL_22.png"
+    },
+    {
+      "frame": 23,
+      "file": "GRASTL_23.png"
+    },
+    {
+      "frame": 24,
+      "file": "GRASTL_24.png"
+    },
+    {
+      "frame": 25,
+      "file": "GRASTL_25.png"
+    },
+    {
+      "frame": 26,
+      "file": "GRASTL_26.png"
+    },
+    {
+      "frame": 27,
+      "file": "GRASTL_27.png"
+    },
+    {
+      "frame": 28,
+      "file": "GRASTL_28.png"
+    },
+    {
+      "frame": 29,
+      "file": "GRASTL_29.png"
+    },
+    {
+      "frame": 30,
+      "file": "GRASTL_30.png"
+    },
+    {
+      "frame": 31,
+      "file": "GRASTL_31.png"
+    },
+    {
+      "frame": 32,
+      "file": "GRASTL_32.png"
+    },
+    {
+      "frame": 33,
+      "file": "GRASTL_33.png"
+    },
+    {
+      "frame": 34,
+      "file": "GRASTL_34.png"
+    },
+    {
+      "frame": 35,
+      "file": "GRASTL_35.png"
+    },
+    {
+      "frame": 36,
+      "file": "GRASTL_36.png"
+    },
+    {
+      "frame": 37,
+      "file": "GRASTL_37.png"
+    },
+    {
+      "frame": 38,
+      "file": "GRASTL_38.png"
+    },
+    {
+      "frame": 39,
+      "file": "GRASTL_39.png"
+    },
+    {
+      "frame": 40,
+      "file": "GRASTL_40.png"
+    },
+    {
+      "frame": 41,
+      "file": "GRASTL_41.png"
+    },
+    {
+      "frame": 42,
+      "file": "GRASTL_42.png"
+    },
+    {
+      "frame": 43,
+      "file": "GRASTL_43.png"
+    },
+    {
+      "frame": 44,
+      "file": "GRASTL_44.png"
+    },
+    {
+      "frame": 45,
+      "file": "GRASTL_45.png"
+    },
+    {
+      "frame": 46,
+      "file": "GRASTL_46.png"
+    },
+    {
+      "frame": 47,
+      "file": "GRASTL_47.png"
+    },
+    {
+      "frame": 48,
+      "file": "GRASTL_48.png"
+    },
+    {
+      "frame": 49,
+      "file": "GRASTL_49.png"
+    },
+    {
+      "frame": 50,
+      "file": "GRASTL_50.png"
+    },
+    {
+      "frame": 51,
+      "file": "GRASTL_51.png"
+    },
+    {
+      "frame": 52,
+      "file": "GRASTL_52.png"
+    },
+    {
+      "frame": 53,
+      "file": "GRASTL_53.png"
+    },
+    {
+      "frame": 54,
+      "file": "GRASTL_54.png"
+    },
+    {
+      "frame": 55,
+      "file": "GRASTL_55.png"
+    },
+    {
+      "frame": 56,
+      "file": "GRASTL_56.png"
+    },
+    {
+      "frame": 57,
+      "file": "GRASTL_57.png"
+    },
+    {
+      "frame": 58,
+      "file": "GRASTL_58.png"
+    },
+    {
+      "frame": 59,
+      "file": "GRASTL_59.png"
+    },
+    {
+      "frame": 60,
+      "file": "GRASTL_60.png"
+    },
+    {
+      "frame": 61,
+      "file": "GRASTL_61.png"
+    },
+    {
+      "frame": 62,
+      "file": "GRASTL_62.png"
+    },
+    {
+      "frame": 63,
+      "file": "GRASTL_63.png"
+    },
+    {
+      "frame": 64,
+      "file": "GRASTL_64.png"
+    },
+    {
+      "frame": 65,
+      "file": "GRASTL_65.png"
+    },
+    {
+      "frame": 66,
+      "file": "GRASTL_66.png"
+    },
+    {
+      "frame": 67,
+      "file": "GRASTL_67.png"
+    },
+    {
+      "frame": 68,
+      "file": "GRASTL_68.png"
+    },
+    {
+      "frame": 69,
+      "file": "GRASTL_69.png"
+    },
+    {
+      "frame": 70,
+      "file": "GRASTL_70.png"
+    },
+    {
+      "frame": 71,
+      "file": "GRASTL_71.png"
+    },
+    {
+      "frame": 72,
+      "file": "GRASTL_72.png"
+    },
+    {
+      "frame": 73,
+      "file": "GRASTL_73.png"
+    },
+    {
+      "frame": 74,
+      "file": "GRASTL_74.png"
+    },
+    {
+      "frame": 75,
+      "file": "GRASTL_75.png"
+    },
+    {
+      "frame": 76,
+      "file": "GRASTL_76.png"
+    },
+    {
+      "frame": 77,
+      "file": "GRASTL_77.png"
+    },
+    {
+      "frame": 78,
+      "file": "GRASTL_78.png"
+    }
+  ]
+}

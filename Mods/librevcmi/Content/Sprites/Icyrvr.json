@@ -1,0 +1,57 @@
+{
+  "basepath": "",
+  "images": [
+    {
+      "frame": 0,
+      "file": "Icyrvr_00.png"
+    },
+    {
+      "frame": 1,
+      "file": "Icyrvr_01.png"
+    },
+    {
+      "frame": 2,
+      "file": "Icyrvr_02.png"
+    },
+    {
+      "frame": 3,
+      "file": "Icyrvr_03.png"
+    },
+    {
+      "frame": 4,
+      "file": "Icyrvr_04.png"
+    },
+    {
+      "frame": 5,
+      "file": "Icyrvr_05.png"
+    },
+    {
+      "frame": 6,
+      "file": "Icyrvr_06.png"
+    },
+    {
+      "frame": 7,
+      "file": "Icyrvr_07.png"
+    },
+    {
+      "frame": 8,
+      "file": "Icyrvr_08.png"
+    },
+    {
+      "frame": 9,
+      "file": "Icyrvr_09.png"
+    },
+    {
+      "frame": 10,
+      "file": "Icyrvr_10.png"
+    },
+    {
+      "frame": 11,
+      "file": "Icyrvr_11.png"
+    },
+    {
+      "frame": 12,
+      "file": "Icyrvr_12.png"
+    }
+  ]
+}

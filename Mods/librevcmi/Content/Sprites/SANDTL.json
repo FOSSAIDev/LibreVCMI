@@ -1,0 +1,101 @@
+{
+  "basepath": "",
+  "images": [
+    {
+      "frame": 0,
+      "file": "SANDTL_00.png"
+    },
+    {
+      "frame": 1,
+      "file": "SANDTL_01.png"
+    },
+    {
+      "frame": 2,
+      "file": "SANDTL_02.png"
+    },
+    {
+      "frame": 3,
+      "file": "SANDTL_03.png"
+    },
+    {
+      "frame": 4,
+      "file": "SANDTL_04.png"
+    },
+    {
+      "frame": 5,
+      "file": "SANDTL_05.png"
+    },
+    {
+      "frame": 6,
+      "file": "SANDTL_06.png"
+    },
+    {
+      "frame": 7,
+      "file": "SANDTL_07.png"
+    },
+    {
+      "frame": 8,
+      "file": "SANDTL_08.png"
+    },
+    {
+      "frame": 9,
+      "file": "SANDTL_09.png"
+    },
+    {
+      "frame": 10,
+      "file": "SANDTL_10.png"
+    },
+    {
+      "frame": 11,
+      "file": "SANDTL_11.png"
+    },
+    {
+      "frame": 12,
+      "file": "SANDTL_12.png"
+    },
+    {
+      "frame": 13,
+      "file": "SANDTL_13.png"
+    },
+    {
+      "frame": 14,
+      "file": "SANDTL_14.png"
+    },
+    {
+      "frame": 15,
+      "file": "SANDTL_15.png"
+    },
+    {
+      "frame": 16,
+      "file": "SANDTL_16.png"
+    },
+    {
+      "frame": 17,
+      "file": "SANDTL_17.png"
+    },
+    {
+      "frame": 18,
+      "file": "SANDTL_18.png"
+    },
+    {
+      "frame": 19,
+      "file": "SANDTL_19.png"
+    },
+    {
+      "frame": 20,
+      "file": "SANDTL_20.png"
+    },
+    {
+      "frame": 21,
+      "file": "SANDTL_21.png"
+    },
+    {
+      "frame": 22,
+      "file": "SANDTL_22.png"
+    },
+    {
+      "frame": 23,
+      "file": "SANDTL_23.png"
+    }
+  ]
+}

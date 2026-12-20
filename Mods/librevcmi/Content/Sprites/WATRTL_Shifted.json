@@ -1,0 +1,137 @@
+{
+  "basepath": "",
+  "images": [
+    {
+      "frame": 0,
+      "file": "WATRTL_00.png"
+    },
+    {
+      "frame": 1,
+      "file": "WATRTL_01.png"
+    },
+    {
+      "frame": 2,
+      "file": "WATRTL_02.png"
+    },
+    {
+      "frame": 3,
+      "file": "WATRTL_03.png"
+    },
+    {
+      "frame": 4,
+      "file": "WATRTL_04.png"
+    },
+    {
+      "frame": 5,
+      "file": "WATRTL_05.png"
+    },
+    {
+      "frame": 6,
+      "file": "WATRTL_06.png"
+    },
+    {
+      "frame": 7,
+      "file": "WATRTL_07.png"
+    },
+    {
+      "frame": 8,
+      "file": "WATRTL_08.png"
+    },
+    {
+      "frame": 9,
+      "file": "WATRTL_09.png"
+    },
+    {
+      "frame": 10,
+      "file": "WATRTL_10.png"
+    },
+    {
+      "frame": 11,
+      "file": "WATRTL_11.png"
+    },
+    {
+      "frame": 12,
+      "file": "WATRTL_12.png"
+    },
+    {
+      "frame": 13,
+      "file": "WATRTL_13.png"
+    },
+    {
+      "frame": 14,
+      "file": "WATRTL_14.png"
+    },
+    {
+      "frame": 15,
+      "file": "WATRTL_15.png"
+    },
+    {
+      "frame": 16,
+      "file": "WATRTL_16.png"
+    },
+    {
+      "frame": 17,
+      "file": "WATRTL_17.png"
+    },
+    {
+      "frame": 18,
+      "file": "WATRTL_18.png"
+    },
+    {
+      "frame": 19,
+      "file": "WATRTL_19.png"
+    },
+    {
+      "frame": 20,
+      "file": "WATRTL_20.png"
+    },
+    {
+      "frame": 21,
+      "file": "WATRTL_21.png"
+    },
+    {
+      "frame": 22,
+      "file": "WATRTL_22.png"
+    },
+    {
+      "frame": 23,
+      "file": "WATRTL_23.png"
+    },
+    {
+      "frame": 24,
+      "file": "WATRTL_24.png"
+    },
+    {
+      "frame": 25,
+      "file": "WATRTL_25.png"
+    },
+    {
+      "frame": 26,
+      "file": "WATRTL_26.png"
+    },
+    {
+      "frame": 27,
+      "file": "WATRTL_27.png"
+    },
+    {
+      "frame": 28,
+      "file": "WATRTL_28.png"
+    },
+    {
+      "frame": 29,
+      "file": "WATRTL_29.png"
+    },
+    {
+      "frame": 30,
+      "file": "WATRTL_30.png"
+    },
+    {
+      "frame": 31,
+      "file": "WATRTL_31.png"
+    },
+    {
+      "frame": 32,
+      "file": "WATRTL_32.png"
+    }
+  ]
+}

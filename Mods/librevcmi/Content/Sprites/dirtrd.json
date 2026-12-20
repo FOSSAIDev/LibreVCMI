@@ -1,0 +1,73 @@
+{
+  "basepath": "",
+  "images": [
+    {
+      "frame": 0,
+      "file": "dirtrd_00.png"
+    },
+    {
+      "frame": 1,
+      "file": "dirtrd_01.png"
+    },
+    {
+      "frame": 2,
+      "file": "dirtrd_02.png"
+    },
+    {
+      "frame": 3,
+      "file": "dirtrd_03.png"
+    },
+    {
+      "frame": 4,
+      "file": "dirtrd_04.png"
+    },
+    {
+      "frame": 5,
+      "file": "dirtrd_05.png"
+    },
+    {
+      "frame": 6,
+      "file": "dirtrd_06.png"
+    },
+    {
+      "frame": 7,
+      "file": "dirtrd_07.png"
+    },
+    {
+      "frame": 8,
+      "file": "dirtrd_08.png"
+    },
+    {
+      "frame": 9,
+      "file": "dirtrd_09.png"
+    },
+    {
+      "frame": 10,
+      "file": "dirtrd_10.png"
+    },
+    {
+      "frame": 11,
+      "file": "dirtrd_11.png"
+    },
+    {
+      "frame": 12,
+      "file": "dirtrd_12.png"
+    },
+    {
+      "frame": 13,
+      "file": "dirtrd_13.png"
+    },
+    {
+      "frame": 14,
+      "file": "dirtrd_14.png"
+    },
+    {
+      "frame": 15,
+      "file": "dirtrd_15.png"
+    },
+    {
+      "frame": 16,
+      "file": "dirtrd_16.png"
+    }
+  ]
+}

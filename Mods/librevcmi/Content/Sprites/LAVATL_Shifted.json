@@ -1,0 +1,321 @@
+{
+  "basepath": "",
+  "images": [
+    {
+      "frame": 0,
+      "file": "LAVATL_00.png"
+    },
+    {
+      "frame": 1,
+      "file": "LAVATL_01.png"
+    },
+    {
+      "frame": 2,
+      "file": "LAVATL_02.png"
+    },
+    {
+      "frame": 3,
+      "file": "LAVATL_03.png"
+    },
+    {
+      "frame": 4,
+      "file": "LAVATL_04.png"
+    },
+    {
+      "frame": 5,
+      "file": "LAVATL_05.png"
+    },
+    {
+      "frame": 6,
+      "file": "LAVATL_06.png"
+    },
+    {
+      "frame": 7,
+      "file": "LAVATL_07.png"
+    },
+    {
+      "frame": 8,
+      "file": "LAVATL_08.png"
+    },
+    {
+      "frame": 9,
+      "file": "LAVATL_09.png"
+    },
+    {
+      "frame": 10,
+      "file": "LAVATL_10.png"
+    },
+    {
+      "frame": 11,
+      "file": "LAVATL_11.png"
+    },
+    {
+      "frame": 12,
+      "file": "LAVATL_12.png"
+    },
+    {
+      "frame": 13,
+      "file": "LAVATL_13.png"
+    },
+    {
+      "frame": 14,
+      "file": "LAVATL_14.png"
+    },
+    {
+      "frame": 15,
+      "file": "LAVATL_15.png"
+    },
+    {
+      "frame": 16,
+      "file": "LAVATL_16.png"
+    },
+    {
+      "frame": 17,
+      "file": "LAVATL_17.png"
+    },
+    {
+      "frame": 18,
+      "file": "LAVATL_18.png"
+    },
+    {
+      "frame": 19,
+      "file": "LAVATL_19.png"
+    },
+    {
+      "frame": 20,
+      "file": "LAVATL_20.png"
+    },
+    {
+      "frame": 21,
+      "file": "LAVATL_21.png"
+    },
+    {
+      "frame": 22,
+      "file": "LAVATL_22.png"
+    },
+    {
+      "frame": 23,
+      "file": "LAVATL_23.png"
+    },
+    {
+      "frame": 24,
+      "file": "LAVATL_24.png"
+    },
+    {
+      "frame": 25,
+      "file": "LAVATL_25.png"
+    },
+    {
+      "frame": 26,
+      "file": "LAVATL_26.png"
+    },
+    {
+      "frame": 27,
+      "file": "LAVATL_27.png"
+    },
+    {
+      "frame": 28,
+      "file": "LAVATL_28.png"
+    },
+    {
+      "frame": 29,
+      "file": "LAVATL_29.png"
+    },
+    {
+      "frame": 30,
+      "file": "LAVATL_30.png"
+    },
+    {
+      "frame": 31,
+      "file": "LAVATL_31.png"
+    },
+    {
+      "frame": 32,
+      "file": "LAVATL_32.png"
+    },
+    {
+      "frame": 33,
+      "file": "LAVATL_33.png"
+    },
+    {
+      "frame": 34,
+      "file": "LAVATL_34.png"
+    },
+    {
+      "frame": 35,
+      "file": "LAVATL_35.png"
+    },
+    {
+      "frame": 36,
+      "file": "LAVATL_36.png"
+    },
+    {
+      "frame": 37,
+      "file": "LAVATL_37.png"
+    },
+    {
+      "frame": 38,
+      "file": "LAVATL_38.png"
+    },
+    {
+      "frame": 39,
+      "file": "LAVATL_39.png"
+    },
+    {
+      "frame": 40,
+      "file": "LAVATL_40.png"
+    },
+    {
+      "frame": 41,
+      "file": "LAVATL_41.png"
+    },
+    {
+      "frame": 42,
+      "file": "LAVATL_42.png"
+    },
+    {
+      "frame": 43,
+      "file": "LAVATL_43.png"
+    },
+    {
+      "frame": 44,
+      "file": "LAVATL_44.png"
+    },
+    {
+      "frame": 45,
+      "file": "LAVATL_45.png"
+    },
+    {
+      "frame": 46,
+      "file": "LAVATL_46.png"
+    },
+    {
+      "frame": 47,
+      "file": "LAVATL_47.png"
+    },
+    {
+      "frame": 48,
+      "file": "LAVATL_48.png"
+    },
+    {
+      "frame": 49,
+      "file": "LAVATL_49.png"
+    },
+    {
+      "frame": 50,
+      "file": "LAVATL_50.png"
+    },
+    {
+      "frame": 51,
+      "file": "LAVATL_51.png"
+    },
+    {
+      "frame": 52,
+      "file": "LAVATL_52.png"
+    },
+    {
+      "frame": 53,
+      "file": "LAVATL_53.png"
+    },
+    {
+      "frame": 54,
+      "file": "LAVATL_54.png"
+    },
+    {
+      "frame": 55,
+      "file": "LAVATL_55.png"
+    },
+    {
+      "frame": 56,
+      "file": "LAVATL_56.png"
+    },
+    {
+      "frame": 57,
+      "file": "LAVATL_57.png"
+    },
+    {
+      "frame": 58,
+      "file": "LAVATL_58.png"
+    },
+    {
+      "frame": 59,
+      "file": "LAVATL_59.png"
+    },
+    {
+      "frame": 60,
+      "file": "LAVATL_60.png"
+    },
+    {
+      "frame": 61,
+      "file": "LAVATL_61.png"
+    },
+    {
+      "frame": 62,
+      "file": "LAVATL_62.png"
+    },
+    {
+      "frame": 63,
+      "file": "LAVATL_63.png"
+    },
+    {
+      "frame": 64,
+      "file": "LAVATL_64.png"
+    },
+    {
+      "frame": 65,
+      "file": "LAVATL_65.png"
+    },
+    {
+      "frame": 66,
+      "file": "LAVATL_66.png"
+    },
+    {
+      "frame": 67,
+      "file": "LAVATL_67.png"
+    },
+    {
+      "frame": 68,
+      "file": "LAVATL_68.png"
+    },
+    {
+      "frame": 69,
+      "file": "LAVATL_69.png"
+    },
+    {
+      "frame": 70,
+      "file": "LAVATL_70.png"
+    },
+    {
+      "frame": 71,
+      "file": "LAVATL_71.png"
+    },
+    {
+      "frame": 72,
+      "file": "LAVATL_72.png"
+    },
+    {
+      "frame": 73,
+      "file": "LAVATL_73.png"
+    },
+    {
+      "frame": 74,
+      "file": "LAVATL_74.png"
+    },
+    {
+      "frame": 75,
+      "file": "LAVATL_75.png"
+    },
+    {
+      "frame": 76,
+      "file": "LAVATL_76.png"
+    },
+    {
+      "frame": 77,
+      "file": "LAVATL_77.png"
+    },
+    {
+      "frame": 78,
+      "file": "LAVATL_78.png"
+    }
+  ]
+}

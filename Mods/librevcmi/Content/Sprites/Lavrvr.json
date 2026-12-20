@@ -1,0 +1,57 @@
+{
+  "basepath": "",
+  "images": [
+    {
+      "frame": 0,
+      "file": "Lavrvr_00.png"
+    },
+    {
+      "frame": 1,
+      "file": "Lavrvr_01.png"
+    },
+    {
+      "frame": 2,
+      "file": "Lavrvr_02.png"
+    },
+    {
+      "frame": 3,
+      "file": "Lavrvr_03.png"
+    },
+    {
+      "frame": 4,
+      "file": "Lavrvr_04.png"
+    },
+    {
+      "frame": 5,
+      "file": "Lavrvr_05.png"
+    },
+    {
+      "frame": 6,
+      "file": "Lavrvr_06.png"
+    },
+    {
+      "frame": 7,
+      "file": "Lavrvr_07.png"
+    },
+    {
+      "frame": 8,
+      "file": "Lavrvr_08.png"
+    },
+    {
+      "frame": 9,
+      "file": "Lavrvr_09.png"
+    },
+    {
+      "frame": 10,
+      "file": "Lavrvr_10.png"
+    },
+    {
+      "frame": 11,
+      "file": "Lavrvr_11.png"
+    },
+    {
+      "frame": 12,
+      "file": "Lavrvr_12.png"
+    }
+  ]
+}

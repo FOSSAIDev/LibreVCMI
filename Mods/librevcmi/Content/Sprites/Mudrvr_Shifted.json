@@ -1,0 +1,57 @@
+{
+  "basepath": "",
+  "images": [
+    {
+      "frame": 0,
+      "file": "Mudrvr_00.png"
+    },
+    {
+      "frame": 1,
+      "file": "Mudrvr_01.png"
+    },
+    {
+      "frame": 2,
+      "file": "Mudrvr_02.png"
+    },
+    {
+      "frame": 3,
+      "file": "Mudrvr_03.png"
+    },
+    {
+      "frame": 4,
+      "file": "Mudrvr_04.png"
+    },
+    {
+      "frame": 5,
+      "file": "Mudrvr_05.png"
+    },
+    {
+      "frame": 6,
+      "file": "Mudrvr_06.png"
+    },
+    {
+      "frame": 7,
+      "file": "Mudrvr_07.png"
+    },
+    {
+      "frame": 8,
+      "file": "Mudrvr_08.png"
+    },
+    {
+      "frame": 9,
+      "file": "Mudrvr_09.png"
+    },
+    {
+      "frame": 10,
+      "file": "Mudrvr_10.png"
+    },
+    {
+      "frame": 11,
+      "file": "Mudrvr_11.png"
+    },
+    {
+      "frame": 12,
+      "file": "Mudrvr_12.png"
+    }
+  ]
+}
