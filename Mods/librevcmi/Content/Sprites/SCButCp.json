@@ -1,0 +1,21 @@
+{
+  "basepath": "",
+  "images": [
+    {
+      "frame": 0,
+      "file": "SCButCp_0.png"
+    },
+    {
+      "frame": 1,
+      "file": "SCButCp_1.png"
+    },
+    {
+      "frame": 2,
+      "file": "SCButCp_2.png"
+    },
+    {
+      "frame": 3,
+      "file": "SCButCp_3.png"
+    }
+  ]
+}

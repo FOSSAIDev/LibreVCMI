@@ -1,0 +1,21 @@
+{
+  "basepath": "",
+  "images": [
+    {
+      "frame": 0,
+      "file": "mubonl_0.png"
+    },
+    {
+      "frame": 1,
+      "file": "mubonl_1.png"
+    },
+    {
+      "frame": 2,
+      "file": "mubonl_2.png"
+    },
+    {
+      "frame": 3,
+      "file": "mubonl_3.png"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "basepath": "",
+  "images": [
+    {
+      "frame": 0,
+      "file": "MuBcanc_0.png"
+    },
+    {
+      "frame": 1,
+      "file": "MuBcanc_1.png"
+    },
+    {
+      "frame": 2,
+      "file": "MuBcanc_2.png"
+    },
+    {
+      "frame": 3,
+      "file": "MuBcanc_3.png"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "basepath": "",
+  "images": [
+    {
+      "frame": 0,
+      "file": "ScnrBRt_0.png"
+    },
+    {
+      "frame": 1,
+      "file": "ScnrBRt_1.png"
+    },
+    {
+      "frame": 2,
+      "file": "ScnrBRt_2.png"
+    },
+    {
+      "frame": 3,
+      "file": "ScnrBRt_3.png"
+    }
+  ]
+}

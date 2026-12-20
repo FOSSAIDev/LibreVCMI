@@ -1,0 +1,53 @@
+{
+  "basepath": "",
+  "images": [
+    {
+      "frame": 0,
+      "file": "SCNRVICT_0.png"
+    },
+    {
+      "frame": 1,
+      "file": "SCNRVICT_1.png"
+    },
+    {
+      "frame": 2,
+      "file": "SCNRVICT_2.png"
+    },
+    {
+      "frame": 3,
+      "file": "SCNRVICT_3.png"
+    },
+    {
+      "frame": 4,
+      "file": "SCNRVICT_4.png"
+    },
+    {
+      "frame": 5,
+      "file": "SCNRVICT_5.png"
+    },
+    {
+      "frame": 6,
+      "file": "SCNRVICT_6.png"
+    },
+    {
+      "frame": 7,
+      "file": "SCNRVICT_7.png"
+    },
+    {
+      "frame": 8,
+      "file": "SCNRVICT_8.png"
+    },
+    {
+      "frame": 9,
+      "file": "SCNRVICT_9.png"
+    },
+    {
+      "frame": 10,
+      "file": "SCNRVICT_10.png"
+    },
+    {
+      "frame": 11,
+      "file": "SCNRVICT_11.png"
+    }
+  ]
+}

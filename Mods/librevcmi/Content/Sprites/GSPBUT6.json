@@ -1,0 +1,21 @@
+{
+  "basepath": "",
+  "images": [
+    {
+      "frame": 0,
+      "file": "GSPBUT6_0.png"
+    },
+    {
+      "frame": 1,
+      "file": "GSPBUT6_1.png"
+    },
+    {
+      "frame": 2,
+      "file": "GSPBUT6_2.png"
+    },
+    {
+      "frame": 3,
+      "file": "GSPBUT6_3.png"
+    }
+  ]
+}
