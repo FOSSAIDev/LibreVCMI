@@ -1,0 +1,17 @@
+{
+  "basepath": "",
+  "images": [
+    {
+      "frame": 0,
+      "file": "sysopb6_0.png"
+    },
+    {
+      "frame": 1,
+      "file": "sysopb6_1.png"
+    },
+    {
+      "frame": 2,
+      "file": "sysopb6_2.png"
+    }
+  ]
+}
