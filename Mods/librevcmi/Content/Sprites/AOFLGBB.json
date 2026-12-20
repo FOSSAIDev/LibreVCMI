@@ -1,0 +1,21 @@
+{
+  "basepath": "",
+  "images": [
+    {
+      "frame": 0,
+      "file": "AOFLGBB_0.png"
+    },
+    {
+      "frame": 1,
+      "file": "AOFLGBB_1.png"
+    },
+    {
+      "frame": 2,
+      "file": "AOFLGBB_2.png"
+    },
+    {
+      "frame": 3,
+      "file": "AOFLGBB_3.png"
+    }
+  ]
+}

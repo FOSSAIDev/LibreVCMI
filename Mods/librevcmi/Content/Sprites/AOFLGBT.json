@@ -1,0 +1,21 @@
+{
+  "basepath": "",
+  "images": [
+    {
+      "frame": 0,
+      "file": "AOFLGBT_0.png"
+    },
+    {
+      "frame": 1,
+      "file": "AOFLGBT_1.png"
+    },
+    {
+      "frame": 2,
+      "file": "AOFLGBT_2.png"
+    },
+    {
+      "frame": 3,
+      "file": "AOFLGBT_3.png"
+    }
+  ]
+}

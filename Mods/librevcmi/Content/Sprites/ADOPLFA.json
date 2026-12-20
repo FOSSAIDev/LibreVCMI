@@ -1,0 +1,13 @@
+{
+  "basepath": "",
+  "images": [
+    {
+      "frame": 0,
+      "file": "ADOPLFA_0.png"
+    },
+    {
+      "frame": 1,
+      "file": "ADOPLFA_1.png"
+    }
+  ]
+}
